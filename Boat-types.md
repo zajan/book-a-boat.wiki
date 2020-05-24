@@ -10,9 +10,9 @@ Each boat must be assigned to one of existing boat types.
 
 ### Endpoints summary
 
-[_GET_ /boat-types](https://github.com/zajan/book-a-boat/wiki/Boat-types/_edit#retrieve-boat-types)
+[_GET_ /boat-types](https://github.com/zajan/book-a-boat/wiki/Boat-types#retrieve-boat-types)
 
-[_POST_ /boat-types](https://github.com/zajan/book-a-boat/wiki/Boat-types/_edit#create-boat-type)
+[_POST_ /boat-types](https://github.com/zajan/book-a-boat/wiki/Boat-types#create-boat-type)
 
 
 
