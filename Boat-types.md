@@ -59,8 +59,7 @@ curl -X POST 'http://localhost:8080/boat-types \
 
 | parameters    |               |           |                                 |
 | ------------- | ------------- |-----------|--------------|
-| **name**      | String        | REQUIRED  | name of the boat type
-       |
+| **name**      | String        | REQUIRED  | name of the boat type |
 
 
 
