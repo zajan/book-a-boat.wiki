@@ -7,3 +7,17 @@ boat renting company.  The main task of the app is to eneble users to
 browse available boats and make reservations on dates that interest
 them. Application has also admin panel which allows to add and edit
 boats.
+
+**Technology stack**
+
+• Spring Boot
+
+• Spring Security
+
+• Spring Data JPA
+
+• Hibernate
+
+• MySQL / H2
+
+• JUnit, Mockito
