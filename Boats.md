@@ -16,11 +16,11 @@ Object representing a boat.
 
 ### Endpoints summary
 
-[_GET_ /boats](https://github.com/zajan/book-a-boat/wiki/_new#retrieve-boats-list)
+[_GET_ /boats](https://github.com/zajan/book-a-boat/wiki/Boats#retrieve-boats-list)
 
-[_GET_ /boats/{boat_id}](https://github.com/zajan/book-a-boat/wiki/_new#retrieve-boat-by-id)
+[_GET_ /boats/{boat_id}](https://github.com/zajan/book-a-boat/wiki/Boats#retrieve-boat-by-id)
 
-[_POST_ /boats](https://github.com/zajan/book-a-boat/wiki/_new#create-boat)
+[_POST_ /boats](https://github.com/zajan/book-a-boat/wiki/Boats#create-boat)
 
 ### Retrieve boats list
 Retrieve list of boats, optionally with pagination and filtering.
