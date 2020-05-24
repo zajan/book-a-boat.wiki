@@ -15,13 +15,13 @@ When user is adding a new photo, photo object is created automatically.
 
 ### Endpoints summary
 
-[_GET_ photos/{name}](https://github.com/zajan/book-a-boat/wiki/_new#retrieve-photo)
+[_GET_ photos/{name}](https://github.com/zajan/book-a-boat/wiki/Photos#retrieve-photo)
 
-[_GET_ /boats/{boat_id}/default-photo](https://github.com/zajan/book-a-boat/wiki/_new#get-default-photo-for-a-boat)
+[_GET_ /boats/{boat_id}/default-photo](https://github.com/zajan/book-a-boat/wiki/Photos#get-default-photo-for-a-boat)
 
-[_POST_ /boats/{boat_id}/default-photo/{photo_name}](https://github.com/zajan/book-a-boat/wiki/_new#set-photo-as-default)
+[_POST_ /boats/{boat_id}/default-photo/{photo_name}](https://github.com/zajan/book-a-boat/wiki/Photos#set-photo-as-default)
 
-[_DELETE_ /photos/{name}](https://github.com/zajan/book-a-boat/wiki/_new#delete-photo-by-name)
+[_DELETE_ /photos/{name}](https://github.com/zajan/book-a-boat/wiki/Photos#delete-photo-by-name)
 
 ### Retrieve photo
 
